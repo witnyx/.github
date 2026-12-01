@@ -1,0 +1,33 @@
+name: Bug report
+description: Something does not work as the documentation says.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for the report. Please never put a vulnerability, a key or a private SBOM in an issue.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The output of `witnyx version`, or the Action's `version` input.
+    validations:
+      required: true
+  - type: dropdown
+    id: channel
+    attributes:
+      label: How you run Witnyx
+      options: [Release binary, Homebrew, Docker image, JAR, GitHub Action, Built from source]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+      description: The command you ran, its exit code and its output (redact anything private).
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: A small SBOM that shows the problem helps most.

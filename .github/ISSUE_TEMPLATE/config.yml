@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a vulnerability
+    url: https://github.com/witnyx/witnyx/security/policy
+    about: Please report security problems privately, never in an issue.
+  - name: Documentation
+    url: https://docs.witnyx.dev
+    about: How to install, run and configure Witnyx.
